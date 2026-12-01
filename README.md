@@ -1,2 +1,2 @@
 # apnacollege_demo
-this is my mirst Git repository
+this is my first Git repository
